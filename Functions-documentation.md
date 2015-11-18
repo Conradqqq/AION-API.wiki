@@ -85,8 +85,6 @@
 
 * * Rest(true/false) - resting
 
-* * GetGlobals() - returns Entity table of player
-
 * * GetSkillCasttime(skillid)
 
 * * GetTarget() - returns ObjectID of current target
