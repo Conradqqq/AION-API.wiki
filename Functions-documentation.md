@@ -1,10 +1,22 @@
 * d(text) - debug string to console
+
 * Sleep(miliseconds)
+
+* IsInGame()
+
+* GetStartupPath()
+
+* GetDistance(x,y,z,x1,y1,z1)
+
+* RegisterEventHandler(eventName, function)
+ - GameLoop.Update - every frame in ame
+ - Module.Initialize - on initializing script
+ - OneTimeCall - one time call
 
 * GetNearestEnemy() - returns nearest entity table
 
 
-* GetLocalEntity() - return local player table
+* GetLocalEntity() - return local entity table
 
 * Player class - contains player table as well
 * * Move(x,y,z) - move
