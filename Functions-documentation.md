@@ -47,6 +47,17 @@
  - include_modelid=
 * GetLocalEntity() - return local entity table
 
+* GetEntity(objectid) - returns entity table of given objectid
+
+* GetAgentDanger(objectid) - how much aggro has objectid
+
+* BlacklistAdd(modelid) - add modelid to blacklist
+
+* CanUseSkill(skillid)
+
+* Reload() - reloads lua
+
+
 * Player class - contains player table as well
 * * Move(x,y,z) - move
 
