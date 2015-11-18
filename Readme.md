@@ -1,8 +1,11 @@
 To use AionHook you need 
+
 1. CheatEngine
 2. Aion 32bit (delete Aion64.bin)
 
 
+
+***
 
 
 1. Launch Aion and log in
