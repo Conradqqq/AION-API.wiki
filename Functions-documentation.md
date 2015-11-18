@@ -92,4 +92,5 @@
 Usage example:
 
 `target = GetNearestEnemy().ObjectID`
+
 `Player.Attack(target)`
