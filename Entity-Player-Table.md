@@ -24,10 +24,10 @@
 * IsConversationOpened
 * RunningState
 * Position
-* * x
-* * y
-* * z
+ - x
+ - y
+ - z
 * Pos
-* * x
-* * y
-* * z
+ - x
+ - y
+ - z
