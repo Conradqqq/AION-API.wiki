@@ -1,3 +1,8 @@
+Player class contains these variables.
+
+To access Level use
+`Player.Level`
+
 * AttackSpeed
 * RotFromWest
 * ObjectID
