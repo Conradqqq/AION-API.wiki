@@ -13,9 +13,38 @@
  - Module.Initialize - on initializing script
  - OneTimeCall - one time call
 
+* GetGameState() 
+
+* GetZone() - returns zone id
+
 * GetNearestEnemy() - returns nearest entity table
 
+* GetNearestLootable() - returns object id 
 
+* CharacterList(method) - returns entities as entity tables, given by method condition
+ - aggro
+ - noks
+ - attackable
+ - friendly
+ - gatherable
+ - lootable
+ - los
+ - player
+ - npc
+ - vendor
+ - alive
+ - dead
+ - lowesthealth
+ - highesthealth
+ - nearest
+ - mindistance=
+ - maxdistance=
+ - coords=
+ - waypoint=
+ - exclude_objectid=
+ - include_objectid=
+ - exclude_modelid=
+ - include_modelid=
 * GetLocalEntity() - return local entity table
 
 * Player class - contains player table as well
