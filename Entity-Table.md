@@ -1,9 +1,14 @@
-Entity table contains these values.
+Entity table contains these variables.
+
 For local player Level use
- GetLocalEntity().Level
+
+` GetLocalEntity().Level`
 
 For other entity Level use
- GetEntity(ObjectID).Level
+
+` GetEntity(ObjectID).Level`
+
+***
 
 * IsEnemy
 * x
