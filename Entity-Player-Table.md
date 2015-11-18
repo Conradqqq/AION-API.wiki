@@ -23,3 +23,11 @@
 * IsResting
 * IsConversationOpened
 * RunningState
+* Position
+* * x
+* * y
+* * z
+* Pos
+* * x
+* * y
+* * z
