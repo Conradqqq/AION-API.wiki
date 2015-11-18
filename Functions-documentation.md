@@ -89,3 +89,7 @@
 
 * * GetTarget() - returns ObjectID of current target
 
+Usage example:
+
+`target = GetNearestEnemy().ObjectID`
+`Player.Attack(target)`
